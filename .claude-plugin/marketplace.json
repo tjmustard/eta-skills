@@ -51,6 +51,16 @@
       "skills": [
         "./skills/research-partner"
       ]
+    },
+    {
+      "name": "design",
+      "description": "Skills for repository branding, icons, banners, and visual assets",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/repo-icon-prompter",
+        "./skills/repo-banner-prompter"
+      ]
     }
   ]
 }
