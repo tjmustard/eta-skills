@@ -3,3 +3,4 @@
 # Mirrored in .gitignore; `make validate` fails if any tracked-tree file matches.
 taste-master.md
 *[Ll]iving*[Mm]aster*[Pp]lan*
+*[Pp]roject*[Pp]ortfolio*[Ii]ndex*
