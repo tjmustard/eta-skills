@@ -50,7 +50,8 @@
       "strict": false,
       "skills": [
         "./skills/research-partner",
-        "./skills/portfolio-brainstormer"
+        "./skills/portfolio-brainstormer",
+        "./skills/hacf-handoff-packager"
       ]
     },
     {
